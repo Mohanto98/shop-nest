@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Support Queries | ShopNest</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Shared CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/footer.css">
+
+    <link rel="stylesheet" href="css/product-details.css">
+
+    <!-- Page CSS -->
+    <link rel="stylesheet" href="css/query.css">
+</head>
+
+<body>
+
+    <!-- Shared Navbar -->
+    <div id="navbar-placeholder"></div>
+
+    <main class="query-page">
+
+        <!-- Page Header -->
+        <section class="query-header">
+            <div class="container">
+                <span class="query-eyebrow">
+                    <i class="bi bi-headset"></i>
+                    CUSTOMER SUPPORT
+                </span>
+
+                <h1>How can we <span>help you?</span></h1>
+
+                <p>
+                    Have a question or facing an issue? Raise a support ticket
+                    and track your requests from one place.
+                </p>
+            </div>
+        </section>
+
+        <!-- Support Content -->
+        <section class="query-content">
+            <div class="container">
+
+                <div class="row g-4">
+
+                    <!-- Left: Raise Query -->
+                    <div class="col-lg-5">
+
+                        <div class="query-form-card">
+
+                            <div class="query-card-heading">
+                                <div class="query-heading-icon">
+                                    <i class="bi bi-ticket-perforated"></i>
+                                </div>
+
+                                <div>
+                                    <h3>Raise a Query</h3>
+                                    <p>Tell us how we can assist you.</p>
+                                </div>
+                            </div>
+
+                            <form id="queryForm">
+
+                                <!-- Issue Type -->
+                                <div class="mb-3">
+                                    <label for="issueType" class="form-label">
+                                        Issue Type <span>*</span>
+                                    </label>
+
+                                    <select class="form-select" id="issueType"
+                                        name="issueType" required>
+
+                                        <option value="">Select issue type</option>
+                                        <option value="Order Related">Order Related</option>
+                                        <option value="Payment Related">Payment Related</option>
+                                        <option value="Delivery Related">Delivery Related</option>
+                                        <option value="Product Related">Product Related</option>
+                                        <option value="Return / Refund">Return / Refund</option>
+                                        <option value="Account Related">Account Related</option>
+                                        <option value="Other">Other</option>
+
+                                    </select>
+                                </div>
+
+                                <!-- Order ID -->
+                                <div class="mb-3">
+                                    <label for="orderId" class="form-label">
+                                        Order ID
+                                        <small>(Optional)</small>
+                                    </label>
+
+                                    <input type="text" class="form-control"
+                                        id="orderId" name="orderId"
+                                        placeholder="Example: SN-ORD-1001">
+                                </div>
+
+                                <!-- Subject -->
+                                <div class="mb-3">
+                                    <label for="issueSubject" class="form-label">
+                                        Subject <span>*</span>
+                                    </label>
+
+                                    <input type="text" class="form-control"
+                                        id="issueSubject" name="subject"
+                                        placeholder="Briefly describe your issue"
+                                        maxlength="100" required>
+                                </div>
+
+                                <!-- Description -->
+                                <div class="mb-3">
+                                    <label for="issueDescription" class="form-label">
+                                        Issue Description <span>*</span>
+                                    </label>
+
+                                    <textarea class="form-control"
+                                        id="issueDescription"
+                                        name="description"
+                                        rows="6"
+                                        maxlength="1000"
+                                        placeholder="Please provide details about your issue..."
+                                        required></textarea>
+
+                                    <div class="description-footer">
+                                        <small>Minimum 10 characters</small>
+                                        <small>
+                                            <span id="descriptionCount">0</span>/1000
+                                        </small>
+                                    </div>
+                                </div>
+
+                                <!-- Submit -->
+                                <button type="submit" class="btn btn-primary raise-ticket-btn">
+                                    <i class="bi bi-send me-2"></i>
+                                    Raise Ticket
+                                </button>
+
+                                <p class="query-form-note">
+                                    <i class="bi bi-shield-check"></i>
+                                    Your support request will be saved for tracking.
+                                </p>
+
+                            </form>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Right: Previous Queries -->
+                    <div class="col-lg-7">
+
+                        <div class="previous-query-card">
+
+                            <div class="previous-query-heading">
+
+                                <div>
+                                    <span class="section-label">YOUR SUPPORT HISTORY</span>
+                                    <h3>Previous Queries</h3>
+                                    <p>Track your support requests and replies.</p>
+                                </div>
+
+                                <div class="ticket-count" id="ticketCount">
+                                    0 Tickets
+                                </div>
+
+                            </div>
+
+                            <!-- Ticket Summary -->
+                            <div class="ticket-summary">
+
+                                <div class="ticket-summary-item">
+                                    <span>Total Tickets</span>
+                                    <strong id="totalTickets">0</strong>
+                                </div>
+
+                                <div class="ticket-summary-item">
+                                    <span>Open</span>
+                                    <strong id="openTickets">0</strong>
+                                </div>
+
+                                <div class="ticket-summary-item">
+                                    <span>Resolved</span>
+                                    <strong id="resolvedTickets">0</strong>
+                                </div>
+
+                            </div>
+
+                            <!-- Ticket List -->
+                            <div id="ticketList" class="ticket-list"></div>
+
+                            <!-- Empty State -->
+                            <div id="ticketEmptyState" class="ticket-empty-state">
+                                <i class="bi bi-inbox"></i>
+                                <h5>No queries yet</h5>
+                                <p>Your submitted support tickets will appear here.</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Ticket Details Modal -->
+    <div class="modal fade query-modal" id="ticketDetailsModal"
+        tabindex="-1" aria-labelledby="ticketDetailsTitle" aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <div>
+                        <span class="section-label">SUPPORT REQUEST</span>
+                        <h5 class="modal-title" id="ticketDetailsTitle">
+                            Ticket Details
+                        </h5>
+                    </div>
+
+                    <button type="button" class="btn-close btn-close-white"
+                        data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body" id="ticketDetailsBody"></div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-primary"
+                        data-bs-dismiss="modal">
+                        Close
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Shared Footer -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/include.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/query.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireless Headphones | ShopNest</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Shared CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/footer.css">
+
+    <!-- Page CSS -->
+    <link rel="stylesheet" href="css/product-details.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <div id="navbar-placeholder"></div>
+
+    <main class="product-details-page">
+
+        <div class="container">
+
+            <!-- Breadcrumb -->
+            <nav aria-label="breadcrumb" class="product-breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item">
+                        <a href="index.html">Home</a>
+                    </li>
+                    <li class="breadcrumb-item">
+                        <a href="products.html">Products</a>
+                    </li>
+                    <li class="breadcrumb-item">
+                        <a href="products.html?category=electronics">Electronics</a>
+                    </li>
+                    <li class="breadcrumb-item active" aria-current="page">
+                        Wireless Headphones
+                    </li>
+                </ol>
+            </nav>
+
+            <!-- Product Main Section -->
+            <section class="product-main-section">
+
+                <div class="row g-5">
+
+                    <!-- Product Gallery -->
+                    <div class="col-lg-6">
+
+                        <div class="product-gallery">
+
+                            <div class="product-image-container">
+
+                                <span class="product-offer-badge">28% OFF</span>
+
+                                <button type="button" class="gallery-arrow gallery-prev" id="prevImage"
+                                    aria-label="Previous image">
+                                    <i class="bi bi-chevron-left"></i>
+                                </button>
+
+                                <img src="images/product/headphone-1.jpg" alt="Wireless Headphones"
+                                    class="main-product-image" id="mainProductImage">
+
+                                <button type="button" class="gallery-arrow gallery-next" id="nextImage"
+                                    aria-label="Next image">
+                                    <i class="bi bi-chevron-right"></i>
+                                </button>
+
+                            </div>
+
+                            <!-- Thumbnails -->
+                            <div class="product-thumbnails">
+
+                                <button type="button" class="thumbnail active" data-index="0"
+                                    aria-label="View headphone image 1">
+                                    <img src="images/product/headphone-1.jpg" alt="Headphones front view">
+                                </button>
+
+                                <button type="button" class="thumbnail" data-index="1"
+                                    aria-label="View headphone image 2">
+                                    <img src="images/product/headphone-2.jpg" alt="Headphones side view">
+                                </button>
+
+                                <button type="button" class="thumbnail" data-index="2"
+                                    aria-label="View headphone image 3">
+                                    <img src="images/product/headphone-3.jpg" alt="Headphones detail view">
+                                </button>
+
+                            </div>
+
+                            <div class="gallery-note">
+                                <i class="bi bi-zoom-in"></i>
+                                Select an image to view different product angles.
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Product Information -->
+                    <div class="col-lg-6">
+
+                        <div class="product-info">
+
+                            <div class="product-category">
+                                ELECTRONICS / AUDIO
+                            </div>
+
+                            <div class="product-title-row">
+                                <h1>Wireless Headphones</h1>
+
+                                <button class="wishlist-button" type="button" id="wishlistButton"
+                                    aria-label="Add to favourites" aria-pressed="false">
+                                    <i class="bi bi-heart" id="wishlistIcon"></i>
+                                </button>
+                            </div>
+
+                            <div class="product-rating">
+                                <span class="rating-stars">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </span>
+
+                                <span class="rating-value">4.5</span>
+                                <a href="#customer-reviews" class="review-link">
+                                    (128 reviews)
+                                </a>
+                            </div>
+
+                            <p class="product-short-description">
+                                Experience exceptional sound quality with our
+                                premium wireless headphones. Designed for
+                                comfort, powerful bass, and long-lasting
+                                performance, they are perfect for music,
+                                entertainment, and everyday use.
+                            </p>
+
+                            <div class="product-availability">
+                                <span class="stock-indicator"></span>
+                                In Stock
+                                <span class="stock-details">Only 24 items left</span>
+                            </div>
+
+                            <!-- Price -->
+
+                            <div class="product-price-section">
+                                <div class="product-current-price" id="currentProductPrice">₹2,499</div>
+                                <div class="product-old-price">₹3,499</div>
+                                <span class="discount-label" id="discountLabel">Save 28%</span>
+                            </div>
+
+                            <p class="tax-note">Inclusive of all taxes</p>
+
+                            <div class="selected-price-summary">
+                                <span id="selectedTierText">Standard price · 1 item</span>
+                                <strong id="productTotalPrice">Total: ₹2,499</strong>
+                            </div>
+
+
+                            <p class="tax-note">
+                                Inclusive of all taxes
+                            </p>
+
+                            <div class="product-divider"></div>
+
+                            <!-- Bulk Pricing -->
+
+                            <div class="bulk-pricing-section">
+
+                                <div class="bulk-pricing-heading">
+                                    <div>
+                                        <h5>Bulk Purchase Pricing</h5>
+                                        <p>Select a quantity to get the best price</p>
+                                    </div>
+
+                                    <span class="bulk-tag">
+                                        <i class="bi bi-tags"></i>
+                                        Special offer
+                                    </span>
+                                </div>
+
+                                <div class="bulk-pricing-table">
+
+                                    <button type="button" class="bulk-pricing-option active" data-min="1" data-max="4"
+                                        data-price="2499" aria-pressed="true">
+
+                                        <div class="bulk-quantity">
+                                            <strong>1–4</strong>
+                                            <span>Pieces</span>
+                                        </div>
+
+                                        <div class="bulk-price">
+                                            <strong>₹2,499</strong>
+                                            <span>Per item</span>
+                                        </div>
+
+                                        <div class="bulk-saving">Standard price</div>
+                                    </button>
+
+                                    <button type="button" class="bulk-pricing-option" data-min="5" data-max="9"
+                                        data-price="2299" aria-pressed="false">
+
+                                        <div class="bulk-quantity">
+                                            <strong>5–9</strong>
+                                            <span>Pieces</span>
+                                        </div>
+
+                                        <div class="bulk-price">
+                                            <strong>₹2,299</strong>
+                                            <span>Per item</span>
+                                        </div>
+
+                                        <div class="bulk-saving">Save ₹200/item</div>
+                                    </button>
+
+                                    <button type="button" class="bulk-pricing-option best-deal" data-min="10"
+                                        data-max="100" data-price="2099" aria-pressed="false">
+
+                                        <span class="best-deal-label">BEST DEAL</span>
+
+                                        <div class="bulk-quantity">
+                                            <strong>10+</strong>
+                                            <span>Pieces</span>
+                                        </div>
+
+                                        <div class="bulk-price">
+                                            <strong>₹2,099</strong>
+                                            <span>Per item</span>
+                                        </div>
+
+                                        <div class="bulk-saving">Save ₹400/item</div>
+                                    </button>
+
+                                </div>
+                            </div>
+
+
+                            <!-- Quantity -->
+
+                            <div class="purchase-section">
+
+                                <label for="quantity" class="quantity-label">Quantity</label>
+
+                                <div class="quantity-control">
+                                    <button type="button" id="decreaseQuantity" aria-label="Decrease quantity">
+                                        <i class="bi bi-dash"></i>
+                                    </button>
+
+                                    <input type="number" id="quantity" value="1" min="1" max="100">
+
+                                    <button type="button" id="increaseQuantity" aria-label="Increase quantity">
+                                        <i class="bi bi-plus"></i>
+                                    </button>
+                                </div>
+
+                                <span class="quantity-hint">
+                                    The applicable bulk price will update automatically.
+                                </span>
+
+                            </div>
+
+
+                            <!-- Actions -->
+                            <div class="product-actions">
+
+                                <button type="button" class="btn-add-cart" id="addToCartButton">
+                                    <i class="bi bi-cart-plus"></i>
+                                    Add to Cart
+                                </button>
+
+                                <button type="button" class="btn-buy-now" id="buyNowButton">
+                                    Buy Now
+                                    <i class="bi bi-arrow-right"></i>
+                                </button>
+
+                            </div>
+
+                            <!-- Delivery Info -->
+                            <div class="delivery-info">
+
+                                <div class="delivery-item">
+                                    <i class="bi bi-truck"></i>
+                                    <div>
+                                        <strong>Free Delivery</strong>
+                                        <span>On orders above ₹999</span>
+                                    </div>
+                                </div>
+
+                                <div class="delivery-item">
+                                    <i class="bi bi-arrow-repeat"></i>
+                                    <div>
+                                        <strong>7-Day Returns</strong>
+                                        <span>Easy return policy</span>
+                                    </div>
+                                </div>
+
+                                <div class="delivery-item">
+                                    <i class="bi bi-shield-check"></i>
+                                    <div>
+                                        <strong>Secure Payment</strong>
+                                        <span>100% secure checkout</span>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Product Details and Specifications -->
+            <section class="product-information-section">
+
+                <div class="section-heading">
+                    <span>PRODUCT INFORMATION</span>
+                    <h2>Product Details</h2>
+                    <p>Everything you need to know about this product.</p>
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-lg-7">
+
+                        <div class="information-card">
+
+                            <h4>About this product</h4>
+
+                            <p>
+                                Enjoy your favourite music with clear audio,
+                                deep bass, and comfortable ear cushions.
+                                These wireless headphones are designed for
+                                daily use, whether you are working, travelling,
+                                studying, or relaxing.
+                            </p>
+
+                            <p>
+                                With a lightweight design and long battery
+                                performance, they offer a convenient listening
+                                experience without the hassle of cables.
+                            </p>
+
+                            <h5>Key Features</h5>
+
+                            <ul class="feature-list">
+                                <li>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    High-quality stereo sound
+                                </li>
+                                <li>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    Comfortable over-ear design
+                                </li>
+                                <li>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    Wireless Bluetooth connectivity
+                                </li>
+                                <li>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    Long-lasting battery performance
+                                </li>
+                                <li>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    Built-in microphone for calls
+                                </li>
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-lg-5">
+
+                        <div class="information-card specifications-card">
+
+                            <h4>Specifications</h4>
+
+                            <div class="specification-row">
+                                <span>Brand</span>
+                                <strong>ShopNest Audio</strong>
+                            </div>
+
+                            <div class="specification-row">
+                                <span>Product Type</span>
+                                <strong>Wireless Headphones</strong>
+                            </div>
+
+                            <div class="specification-row">
+                                <span>Connectivity</span>
+                                <strong>Bluetooth</strong>
+                            </div>
+
+                            <div class="specification-row">
+                                <span>Colour</span>
+                                <strong>Black</strong>
+                            </div>
+
+                            <div class="specification-row">
+                                <span>Microphone</span>
+                                <strong>Yes</strong>
+                            </div>
+
+                            <div class="specification-row">
+                                <span>Warranty</span>
+                                <strong>1 Year</strong>
+                            </div>
+
+                            <div class="specification-row">
+                                <span>Availability</span>
+                                <strong class="spec-stock">In Stock</strong>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Customer Reviews -->
+            <section class="customer-reviews-section" id="customer-reviews">
+
+                <div class="section-heading">
+                    <span>WHAT CUSTOMERS SAY</span>
+                    <h2>Customer Reviews</h2>
+                    <p>Feedback from customers who purchased this product.</p>
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-lg-4">
+
+                        <div class="review-summary-card">
+
+                            <div class="review-average">4.5</div>
+
+                            <div class="review-summary-stars">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                            </div>
+
+                            <p>Based on 128 reviews</p>
+
+                            <div class="rating-breakdown">
+
+                                <div class="rating-bar-row">
+                                    <span>5</span>
+                                    <i class="bi bi-star-fill"></i>
+                                    <div class="rating-bar">
+                                        <div style="width:75%"></div>
+                                    </div>
+                                    <small>75%</small>
+                                </div>
+
+                                <div class="rating-bar-row">
+                                    <span>4</span>
+                                    <i class="bi bi-star-fill"></i>
+                                    <div class="rating-bar">
+                                        <div style="width:15%"></div>
+                                    </div>
+                                    <small>15%</small>
+                                </div>
+
+                                <div class="rating-bar-row">
+                                    <span>3</span>
+                                    <i class="bi bi-star-fill"></i>
+                                    <div class="rating-bar">
+                                        <div style="width:6%"></div>
+                                    </div>
+                                    <small>6%</small>
+                                </div>
+
+                                <div class="rating-bar-row">
+                                    <span>2</span>
+                                    <i class="bi bi-star-fill"></i>
+                                    <div class="rating-bar">
+                                        <div style="width:3%"></div>
+                                    </div>
+                                    <small>3%</small>
+                                </div>
+
+                                <div class="rating-bar-row">
+                                    <span>1</span>
+                                    <i class="bi bi-star-fill"></i>
+                                    <div class="rating-bar">
+                                        <div style="width:1%"></div>
+                                    </div>
+                                    <small>1%</small>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-lg-8">
+
+                        <div class="review-list">
+
+                            <article class="review-card">
+
+                                <div class="review-header">
+                                    <div class="review-avatar">AS</div>
+
+                                    <div>
+                                        <h6>Arjun Sharma</h6>
+                                        <span>Verified Purchase</span>
+                                    </div>
+
+                                    <div class="review-date">12 Nov 2026</div>
+                                </div>
+
+                                <div class="review-stars">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+
+                                <h5>Excellent sound quality</h5>
+
+                                <p>
+                                    The sound quality is excellent and the
+                                    headphones are very comfortable. Good
+                                    value for money.
+                                </p>
+
+                            </article>
+
+                            <article class="review-card">
+
+                                <div class="review-header">
+                                    <div class="review-avatar">PM</div>
+
+                                    <div>
+                                        <h6>Priya Mehta</h6>
+                                        <span>Verified Purchase</span>
+                                    </div>
+
+                                    <div class="review-date">08 Nov 2026</div>
+                                </div>
+
+                                <div class="review-stars">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star"></i>
+                                </div>
+
+                                <h5>Comfortable and stylish</h5>
+
+                                <p>
+                                    I use these headphones every day.
+                                    The design is lightweight and the
+                                    battery performance is good.
+                                </p>
+
+                            </article>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/include.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/product-gallery.js"></script>
+    <script src="js/product-details.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,401 @@
+
+/* CHECKOUT PAGE */
+
+.checkout-page {
+    padding-top: 3rem;
+    padding-bottom: 4rem;
+}
+
+.checkout-panel,
+.order-summary-card {
+    padding: 24px;
+    border-radius: 14px;
+}
+
+.checkout-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+    font-weight: 700;
+}
+
+.checkout-step {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: var(--brand);
+    color: #07111f;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* CRYPTO OPTIONS */
+
+.crypto-option {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 16px;
+    border: 1px solid var(--border-color);
+    border-radius: 11px;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.crypto-option:hover {
+    border-color: var(--brand);
+    background: var(--soft);
+}
+
+.crypto-option:has(input:checked) {
+    border-color: var(--brand);
+    background: rgba(56, 189, 248, .07);
+}
+
+.crypto-option .form-check-input {
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.crypto-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    font-size: 23px;
+    flex-shrink: 0;
+}
+
+.bitcoin-icon {
+    background: rgba(247, 147, 26, .15);
+    color: #f7931a;
+}
+
+.monero-icon {
+    background: rgba(255, 102, 0, .13);
+    color: #ff6600;
+}
+
+.crypto-info {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    flex: 1;
+}
+
+.crypto-info strong {
+    font-size: 15px;
+    color: var(--ink);
+}
+
+.crypto-info small {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.crypto-symbol {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--brand);
+}
+
+/* CRYPTO CONVERSION */
+
+.crypto-conversion {
+    padding: 18px;
+    background: var(--soft);
+    border: 1px solid var(--border-color);
+    border-radius: 11px;
+}
+
+.conversion-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.conversion-live {
+    color: #22c55e;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.conversion-live i {
+    font-size: 7px;
+    margin-right: 4px;
+}
+
+.crypto-amount {
+    margin-top: 15px;
+    font-size: clamp(21px, 3vw, 27px);
+    font-weight: 800;
+    color: var(--brand);
+    overflow-wrap: anywhere;
+}
+
+.conversion-fiat {
+    margin-top: 5px;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.conversion-note {
+    margin-top: 13px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border-color);
+    font-size: 11px;
+    color: var(--muted);
+}
+
+/* ORDER SUMMARY */
+
+.order-summary-card {
+    position: sticky;
+    top: 100px;
+}
+
+.order-summary-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.order-summary-header h5 {
+    font-weight: 700;
+}
+
+.order-items-count {
+    padding: 6px 11px;
+    background: var(--soft);
+    color: var(--brand);
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.checkout-product {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 17px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.checkout-product-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.checkout-product-info h6 {
+    margin-bottom: 7px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.product-rating {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 7px;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.rating-stars {
+    color: #fbbf24;
+    letter-spacing: 1px;
+    font-size: 14px;
+}
+
+.checkout-product-quantity {
+    margin-bottom: 5px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.checkout-product-price {
+    font-size: 15px;
+    color: var(--ink);
+}
+
+.checkout-product-image {
+    width: 100px;
+    height: 100px;
+    flex-shrink: 0;
+    padding: 7px;
+    background: var(--soft);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.checkout-product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* PRICE DETAILS */
+
+.price-details {
+    padding-top: 20px;
+}
+
+.price-details h6 {
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.price-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 13px;
+    font-size: 14px;
+}
+
+.price-row span:first-child {
+    color: var(--muted);
+}
+
+.price-details hr {
+    margin: 18px 0;
+}
+
+.total-row {
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.total-row strong {
+    color: var(--ink);
+}
+
+.total-row strong:last-child {
+    color: var(--brand);
+}
+
+/* PLACE ORDER */
+
+.place-order-btn {
+    padding: 13px;
+    border-radius: 9px;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.place-order-btn:disabled {
+    opacity: .55;
+    cursor: not-allowed;
+}
+
+.checkout-security-note {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    margin-top: 16px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.checkout-security-note i {
+    color: #22c55e;
+}
+
+/* ORDER SUCCESS POPUP */
+
+.order-success-modal {
+    background: var(--card-bg);
+    color: var(--ink);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+}
+
+.order-success-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 72px;
+    height: 72px;
+    margin: auto;
+    border-radius: 50%;
+    background: rgba(34, 197, 94, .13);
+    color: #22c55e;
+    font-size: 38px;
+}
+
+.order-success-modal h3 {
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.success-order-details {
+    margin-top: 22px;
+    padding: 15px;
+    background: var(--soft);
+    border-radius: 10px;
+    text-align: left;
+}
+
+.success-order-details div {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 0;
+    font-size: 13px;
+}
+
+.success-order-details div + div {
+    border-top: 1px solid var(--border-color);
+}
+
+.success-order-details span {
+    color: var(--muted);
+}
+
+.success-order-details strong {
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+    .order-summary-card {
+        position: static;
+    }
+}
+
+@media (max-width: 576px) {
+    .checkout-panel,
+    .order-summary-card {
+        padding: 18px;
+    }
+
+    .checkout-product-image {
+        width: 85px;
+        height: 85px;
+    }
+
+    .checkout-product-info h6 {
+        font-size: 14px;
+    }
+
+    .checkout-product {
+        gap: 10px;
+    }
+}

@@ -1,0 +1,401 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Home | ShopNest</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/navbar.css" rel="stylesheet">
+    <link href="css/footer.css" rel="stylesheet">
+    <link href="css/products.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/product-details.css">
+    <link href="css/home.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Reusable Navbar -->
+    <div id="navbar-placeholder"></div>
+
+    <main class="container page-section home-page">
+
+        <!-- Hero Section -->
+        <section class="hero mb-5">
+
+            <div class="row align-items-center g-4">
+
+                <div class="col-lg-7">
+
+                    <span class="badge text-bg-primary mb-3">
+                        NEW SEASON COLLECTION
+                    </span>
+
+                    <h1 class="display-4">
+                        Find your next favourite thing.
+                    </h1>
+
+                    <p class="my-3">
+                        Explore everyday essentials, smart gadgets and
+                        thoughtful picks—all in one place.
+                    </p>
+
+                    <a class="btn btn-primary btn-lg mt-2"
+                        href="products.html">
+                        Explore products
+                    </a>
+
+                </div>
+
+                <div class="col-lg-5">
+                    <div class="hero-art">
+                        <i class="bi bi-bag-heart"></i>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Category Shopping Section -->
+        <section class="category-shopping-section mb-5">
+
+            <div class="mb-3">
+                <h2 class="section-title h3 mb-1">
+                    Shop by Category
+                </h2>
+
+                <p class="muted mb-0">
+                    Find products from your favourite categories.
+                </p>
+            </div>
+
+            <div class="category-filter-list" id="categoryFilters">
+
+                <button type="button"
+                    class="category-filter active"
+                    data-category="all">
+
+                    <i class="bi bi-grid"></i>
+                    <span>All Products</span>
+
+                </button>
+
+                <button type="button"
+                    class="category-filter"
+                    data-category="grocery">
+
+                    <i class="bi bi-basket2"></i>
+                    <span>Grocery</span>
+
+                </button>
+
+                <button type="button"
+                    class="category-filter"
+                    data-category="electronics">
+
+                    <i class="bi bi-laptop"></i>
+                    <span>Electronics</span>
+
+                </button>
+
+                <button type="button"
+                    class="category-filter"
+                    data-category="clothing">
+
+                    <i class="bi bi-person-standing"></i>
+                    <span>Clothing</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Featured Products -->
+        <section class="featured-products-section">
+
+            <div class="d-flex justify-content-between align-items-center mb-3">
+
+                <div>
+                    <h2 class="section-title h3 mb-1">
+                        Featured Products
+                    </h2>
+
+                    <p class="muted mb-0" id="productResultText">
+                        Showing all products
+                    </p>
+                </div>
+
+                <a href="products.html" class="see-all-link">
+                    See all products
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <!-- Product Grid -->
+            <div class="row g-4" id="homeProductGrid">
+
+
+                <!-- Product 1: Headphones -->
+                <div class="col-6 col-md-4 col-lg-3 home-product-item"
+                    data-category="electronics">
+
+                    <a href="product-details.html?id=headphones"
+                        class="product-card-link">
+
+                        <article class="product-card">
+
+                            <div class="product-image-wrapper">
+
+                                <img src="images/product/headphone-1.jpg"
+                                    alt="Wireless Headphones"
+                                    class="product-image">
+
+                                <span class="product-category">
+                                    Electronics
+                                </span>
+
+                            </div>
+
+                            <div class="product-card-content">
+
+                                <h5 class="product-name">
+                                    Wireless Headphones
+                                </h5>
+
+                                <p class="product-description">
+                                    Enjoy clear sound and comfortable
+                                    listening with wireless connectivity.
+                                </p>
+
+                                <div class="product-rating">
+                                    <span class="rating-stars">★★★★★</span>
+                                    <span class="rating-value">4.5</span>
+                                    <span class="rating-count">(128)</span>
+                                </div>
+
+                                <div class="product-price">
+                                    ₹2,499
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    </a>
+
+                </div>
+
+
+                <!-- Product 2: Smart Watch -->
+                <div class="col-6 col-md-4 col-lg-3 home-product-item"
+                    data-category="electronics">
+
+                    <a href="product-details.html?id=smart-watch"
+                        class="product-card-link">
+
+                        <article class="product-card">
+
+                            <div class="product-image-wrapper">
+
+                                <img src="images/product/headphone-2.jpg"
+                                    alt="Smart Watch"
+                                    class="product-image">
+
+                                <span class="product-category">
+                                    Electronics
+                                </span>
+
+                            </div>
+
+                            <div class="product-card-content">
+
+                                <h5 class="product-name">
+                                    Smart Watch
+                                </h5>
+
+                                <p class="product-description">
+                                    Track your daily activity and stay
+                                    connected wherever you go.
+                                </p>
+
+                                <div class="product-rating">
+                                    <span class="rating-stars">★★★★★</span>
+                                    <span class="rating-value">4.7</span>
+                                    <span class="rating-count">(96)</span>
+                                </div>
+
+                                <div class="product-price">
+                                    ₹3,199
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    </a>
+
+                </div>
+
+
+                <!-- Product 3: Backpack -->
+                <div class="col-6 col-md-4 col-lg-3 home-product-item"
+                    data-category="accessories">
+
+                    <a href="product-details.html?id=backpack"
+                        class="product-card-link">
+
+                        <article class="product-card">
+
+                            <div class="product-image-wrapper">
+
+                                <img src="images/product/headphone-3.jpg"
+                                    alt="Everyday Backpack"
+                                    class="product-image">
+
+                                <span class="product-category">
+                                    Accessories
+                                </span>
+
+                            </div>
+
+                            <div class="product-card-content">
+
+                                <h5 class="product-name">
+                                    Everyday Backpack
+                                </h5>
+
+                                <p class="product-description">
+                                    A lightweight backpack with spacious
+                                    compartments for everyday use.
+                                </p>
+
+                                <div class="product-rating">
+                                    <span class="rating-stars">★★★★☆</span>
+                                    <span class="rating-value">4.2</span>
+                                    <span class="rating-count">(84)</span>
+                                </div>
+
+                                <div class="product-price">
+                                    ₹1,299
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    </a>
+
+                </div>
+
+
+                <!-- Product 4: Running Shoes -->
+                <div class="col-6 col-md-4 col-lg-3 home-product-item"
+                    data-category="clothing">
+
+                    <a href="product-details.html?id=running-shoes"
+                        class="product-card-link">
+
+                        <article class="product-card">
+
+                            <div class="product-image-wrapper">
+
+                                <img src="images/product/headphone-1.jpg"
+                                    alt="Running Shoes"
+                                    class="product-image">
+
+                                <span class="product-category">
+                                    Clothing
+                                </span>
+
+                            </div>
+
+                            <div class="product-card-content">
+
+                                <h5 class="product-name">
+                                    Running Shoes
+                                </h5>
+
+                                <p class="product-description">
+                                    Comfortable and durable running shoes
+                                    designed for everyday movement.
+                                </p>
+
+                                <div class="product-rating">
+                                    <span class="rating-stars">★★★★★</span>
+                                    <span class="rating-value">4.6</span>
+                                    <span class="rating-count">(152)</span>
+                                </div>
+
+                                <div class="product-price">
+                                    ₹2,099
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    </a>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- Empty Category Message -->
+            <div id="emptyCategoryMessage" class="empty-category-message"
+                style="display: none;">
+
+                <i class="bi bi-bag-x"></i>
+
+                <h5>No products available</h5>
+
+                <p class="muted mb-3">
+                    There are currently no products in this category.
+                </p>
+
+                <button type="button" class="btn btn-outline-primary"
+                    id="showAllProducts">
+
+                    View all products
+
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Reusable Footer -->
+    <div id="footer-placeholder"></div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/include.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/home.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Registration Verification | ShopNest</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Common CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/footer.css">
+
+    <link rel="stylesheet" href="css/product-details.css">
+
+    <!-- Verification CSS -->
+    <link rel="stylesheet" href="css/registration-verification.css">
+</head>
+
+<body>
+
+    <!-- Shared Navbar -->
+    <div id="navbar-placeholder"></div>
+
+    <main class="auth-page">
+        <div class="container">
+
+            <div class="auth-layout">
+
+                <section class="auth-form-panel">
+
+                    <div class="auth-form-content">
+
+                        <a href="register.html" class="auth-back">
+                            <i class="bi bi-arrow-left"></i>
+                            Back to registration
+                        </a>
+
+                        <div class="two-factor-icon">
+                            <i class="bi bi-shield-lock"></i>
+                        </div>
+
+                        <span class="form-eyebrow">
+                            REGISTRATION VERIFICATION
+                        </span>
+
+                        <h2>Verify your account</h2>
+
+                        <p class="auth-description">
+                            Copy the generated verification key below
+                            and paste it into the verification box.
+                        </p>
+
+                        <form id="registrationVerificationForm">
+
+                            <!-- Generated Key -->
+                            <div class="mb-4">
+
+                                <label class="form-label"
+                                       for="generatedKey">
+                                    Your verification key
+                                </label>
+
+                                <div class="input-icon-wrapper">
+                                    <i class="bi bi-key"></i>
+
+                                    <input type="text"
+                                           class="form-control generated-key-input"
+                                           id="generatedKey"
+                                           readonly
+                                           aria-label="Generated verification key">
+                                </div>
+
+                                <button type="button"
+                                        class="copy-key-button"
+                                        id="copyKeyButton">
+                                    <i class="bi bi-copy"></i>
+                                    Copy verification key
+                                </button>
+
+                            </div>
+
+                            <!-- User Paste Area -->
+                            <div class="mb-4">
+
+                                <label class="form-label"
+                                       for="pastedKey">
+                                    Paste verification key
+                                </label>
+
+                                <textarea
+                                    class="form-control verification-textarea"
+                                    id="pastedKey"
+                                    rows="3"
+                                    placeholder="Paste your copied verification key here..."
+                                    required></textarea>
+
+                            </div>
+
+                            <!-- Error Message -->
+                            <div id="verificationError"
+                                 class="verification-error d-none">
+                                <i class="bi bi-exclamation-circle"></i>
+                                Invalid verification key. Please try again.
+                            </div>
+
+                            <!-- Success Message -->
+                            <div id="verificationSuccess"
+                                 class="verification-success d-none">
+                                <i class="bi bi-check-circle"></i>
+                                Verification successful. Redirecting to login...
+                            </div>
+
+                            <!-- Submit -->
+                            <button type="submit"
+                                    class="btn auth-submit-btn w-100"
+                                    id="registrationVerifyButton">
+
+                                Submit
+                                <i class="bi bi-arrow-right"></i>
+
+                            </button>
+
+                        </form>
+
+                        <div class="auth-divider">
+                            <span>ACCOUNT SECURITY</span>
+                        </div>
+
+                        <p class="auth-switch">
+                            Already have an account?
+                            <a href="login.html">Sign in</a>
+                        </p>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Universal Footer -->
+    <div id="footer-placeholder"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/include.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/registration-verification.js"></script>
+
+</body>
+</html>

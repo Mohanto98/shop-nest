@@ -1,0 +1,180 @@
+
+/* ==========================================
+   SHOPNEST - LOGIN PAGE
+========================================== */
+
+.auth-page {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 0;
+}
+
+.auth-layout {
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+.auth-form-panel {
+    width: 100%;
+    max-width: 480px;
+    flex: 1;
+    border-radius: 20px;
+}
+
+.auth-form-content {
+    width: 100%;
+    padding: 35px;
+}
+
+/* CAPTCHA Container */
+
+.captcha-container {
+    padding: 18px;
+    margin-top: 22px;
+    margin-bottom: 22px;
+
+    background: #111c2e;
+    border: 1px solid #26364f;
+    border-radius: 14px;
+}
+
+.captcha-heading {
+    color: #e5edf8;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.captcha-heading i {
+    color: #38bdf8;
+    margin-right: 7px;
+    font-size: 17px;
+}
+
+.captcha-instruction {
+    color: #9aabc2;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+/* Emoji Options */
+
+.captcha-options {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.captcha-option {
+    height: 65px;
+    border: 1px solid #26364f;
+    border-radius: 10px;
+
+    background: #1b2a40;
+    color: #ffffff;
+
+    font-size: 30px;
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+.captcha-option:hover {
+    border-color: #38bdf8;
+    background: #263d5a;
+    transform: translateY(-3px);
+}
+
+.captcha-option.captcha-correct {
+    border: 2px solid #22c55e;
+    background: rgba(34, 197, 94, 0.12);
+}
+
+.captcha-option.captcha-incorrect {
+    border: 2px solid #ef4444;
+    background: rgba(239, 68, 68, 0.12);
+}
+
+/* CAPTCHA Messages */
+
+.captcha-message {
+    min-height: 20px;
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+.captcha-message.success {
+    color: #4ade80;
+}
+
+.captcha-message.error {
+    color: #f87171;
+}
+
+/* Refresh Button */
+
+.captcha-refresh {
+    border: none;
+    background: transparent;
+
+    color: #38bdf8;
+    font-size: 13px;
+
+    padding: 0;
+    cursor: pointer;
+
+    transition: color 0.2s;
+}
+
+.captcha-refresh:hover {
+    color: #7dd3fc;
+}
+
+.captcha-refresh i {
+    margin-right: 5px;
+}
+
+/* Responsive */
+
+@media (max-width: 480px) {
+
+    .captcha-container {
+        padding: 14px;
+    }
+
+    .captcha-option {
+        height: 55px;
+        font-size: 25px;
+    }
+
+}
+
+/* Password eye icon */
+.input-icon-wrapper {
+    position: relative;
+}
+
+.input-icon-wrapper input {
+    padding-right: 45px;
+}
+
+.password-toggle {
+    position: absolute;
+    top: 50%;
+    right: 14px;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    color: #9aabc2;
+    font-size: 18px;
+    cursor: pointer;
+    padding: 5px;
+    z-index: 2;
+}
+
+.password-toggle:hover {
+    color: #38bdf8;
+}

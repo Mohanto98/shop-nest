@@ -1,0 +1,176 @@
+<nav class="navbar navbar-expand-lg sticky-top shop-navbar">
+    <div class="container">
+
+        <!-- Brand -->
+        <a class="navbar-brand" href="index.html">
+            Shop<span>Nest</span>
+        </a>
+
+        <!-- Mobile menu -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+            aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+
+            <!-- Navigation links -->
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+
+                <!-- Products Dropdown -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="productsDropdown" role="button"
+                        data-bs-toggle="dropdown" aria-expanded="false">
+                        Products
+                    </a>
+
+                    <ul class="dropdown-menu products-dropdown" aria-labelledby="productsDropdown">
+
+                        <li>
+                            <a class="dropdown-item" href="products.html">
+                                <i class="bi bi-grid"></i>
+                                All Products
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="products.html?category=grocery">
+                                <i class="bi bi-basket2"></i>
+                                Grocery
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="products.html?category=clothing">
+                                <i class="bi bi-person-standing"></i>
+                                Clothing
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="products.html?category=electronics">
+                                <i class="bi bi-laptop"></i>
+                                Electronics
+                            </a>
+                        </li>
+
+                    </ul>
+                </li>
+
+                <!-- My Orders -->
+                <li class="nav-item">
+                    <a class="nav-link" href="my-orders.html" data-page="my-orders.html">
+                        My Orders
+                    </a>
+                </li>
+
+                <!-- Support -->
+
+                <!-- Support Dropdown -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="supportDropdown" role="button"
+                        data-bs-toggle="dropdown" aria-expanded="false">
+                        Support
+                    </a>
+
+                    <ul class="dropdown-menu products-dropdown" aria-labelledby="supportDropdown">
+
+                        <!-- News -->
+                        <li>
+                            <a class="dropdown-item" href="news.html">
+                                <i class="bi bi-newspaper"></i>
+                                News
+                            </a>
+                        </li>
+
+                        <!-- Raise a Query -->
+                        <li>
+                            <a class="dropdown-item" href="query.html">
+                                <i class="bi bi-headset"></i>
+                                Raise a Query
+                            </a>
+                        </li>
+
+                        <!-- Invite Friends -->
+                        <li>
+                            <a class="dropdown-item" href="invite.html">
+                                <i class="bi bi-person-plus"></i>
+                                Invite Friends
+                            </a>
+                        </li>
+
+                    </ul>
+                </li>
+
+
+            </ul>
+
+            <!-- Right-side icons -->
+            <div class="navbar-actions">
+
+                <!-- Login -->
+                <a href="login.html" class="icon-action" aria-label="Login" title="Login">
+
+                    <i class="bi bi-person-circle"></i>
+                </a>
+
+                <!-- Cart -->
+                <button class="icon-action cart-action" type="button" id="navbarCartButton" data-bs-toggle="offcanvas"
+                    data-bs-target="#cartDrawer" aria-controls="cartDrawer">
+
+                    <i class="bi bi-cart3"></i>
+                    <span class="cart-count" id="navbarCartCount">0</span>
+                </button>
+
+            </div>
+        </div>
+    </div>
+</nav>
+
+
+<div class="offcanvas offcanvas-end cart-drawer" tabindex="-1" id="cartDrawer" aria-labelledby="cartDrawerLabel">
+
+    <div class="offcanvas-header">
+        <div>
+            <h5 class="offcanvas-title" id="cartDrawerLabel">Shopping Cart</h5>
+            <small class="cart-subtitle">Your selected products</small>
+        </div>
+
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+
+    <div class="offcanvas-body">
+
+        <div id="cartDrawerItems"></div>
+
+        <div id="cartDrawerEmpty" class="cart-empty-state">
+            <i class="bi bi-cart-x"></i>
+            <h6>Your cart is empty</h6>
+            <p>Add some products to get started.</p>
+            <a href="products.html" class="btn btn-outline-primary">
+                Continue Shopping
+            </a>
+        </div>
+
+        <div id="cartDrawerFooter" class="cart-drawer-footer">
+
+            <div class="cart-subtotal-row">
+                <span>Subtotal</span>
+                <strong id="cartDrawerSubtotal">₹0</strong>
+            </div>
+
+            <p class="cart-tax-note">Taxes and delivery charges calculated at checkout.</p>
+
+            <a href="cart.html" class="btn btn-outline-primary w-100 mb-2">
+                View Full Cart
+            </a>
+
+            <a href="checkout.html" class="btn btn-primary w-100">
+                Proceed to Checkout
+            </a>
+
+        </div>
+
+    </div>
+</div>

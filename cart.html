@@ -1,0 +1,113 @@
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cart | ShopNest</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/navbar.css" rel="stylesheet">
+    <link href="css/footer.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/product-details.css">
+    <link href="css/cart.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Reusable Navbar -->
+    <div id="navbar-placeholder"></div>
+
+    <main class="container cart-page">
+
+        <div class="cart-heading">
+            <div>
+                <h1 class="section-title">Your shopping cart</h1>
+                <p class="muted mb-0" id="cartItemCount">Your selected products</p>
+            </div>
+
+            <a href="products.html" class="continue-shopping">
+                <i class="bi bi-arrow-left"></i> Continue shopping
+            </a>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Cart Products -->
+            <section class="col-lg-8">
+
+                <div id="cartPageItems"></div>
+
+                <!-- Empty Cart -->
+                <div id="cartPageEmpty" class="cart-page-empty" style="display:none;">
+                    <i class="bi bi-cart-x"></i>
+                    <h4>Your cart is empty</h4>
+                    <p class="muted">You haven't added any products to your cart yet.</p>
+                    <a href="products.html" class="btn btn-primary mt-2">
+                        Start Shopping
+                    </a>
+                </div>
+
+            </section>
+
+            <!-- Order Summary -->
+            <aside class="col-lg-4">
+
+                <div class="cart-summary" id="cartSummary">
+
+                    <h5>Order summary</h5>
+
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span id="cartPageSubtotal">₹0</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Delivery</span>
+                        <span id="cartPageDelivery">₹99</span>
+                    </div>
+
+                    <hr>
+
+                    <div class="summary-row summary-total">
+                        <span>Total</span>
+                        <span id="cartPageTotal">₹0</span>
+                    </div>
+
+                    <p class="cart-summary-note">
+                        Taxes and delivery charges are calculated at checkout.
+                    </p>
+
+                    <a href="checkout.html" class="btn btn-primary w-100 mt-3" id="checkoutButton">
+                        Proceed to checkout
+                        <i class="bi bi-arrow-right ms-1"></i>
+                    </a>
+
+                    <div class="secure-checkout">
+                        <i class="bi bi-shield-check"></i>
+                        Secure checkout
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <!-- Reusable Footer -->
+    <div id="footer-placeholder"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/include.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/cart-page.js"></script>
+
+</body>
+</html>
+```

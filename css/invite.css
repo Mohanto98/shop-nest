@@ -1,0 +1,712 @@
+
+/* ==============================
+   INVITE PAGE
+================================ */
+
+.invite-page {
+    min-height: 100vh;
+    background: #0b1220;
+}
+
+/* Page Header */
+
+.invite-header {
+    padding: 70px 0;
+    background:
+        radial-gradient(circle at 85% 20%, rgba(56, 189, 248, 0.14), transparent 35%),
+        linear-gradient(135deg, #0b1220, #111c2e);
+    border-bottom: 1px solid #26364f;
+}
+
+.invite-header-content {
+    max-width: 760px;
+}
+
+.invite-eyebrow,
+.section-label {
+    color: #38bdf8;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+}
+
+.invite-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 17px;
+}
+
+.invite-header h1 {
+    font-size: clamp(35px, 5vw, 52px);
+    font-weight: 800;
+    letter-spacing: -1.2px;
+    margin-bottom: 15px;
+}
+
+.invite-header h1 span {
+    color: #38bdf8;
+}
+
+.invite-header p {
+    color: #9aabc2;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 650px;
+    margin: 0;
+}
+
+/* Common Section */
+
+.invite-section,
+.cashback-section,
+.referral-activity-section {
+    padding: 65px 0;
+}
+
+.cashback-section {
+    background: #0e192a;
+    border-top: 1px solid #26364f;
+    border-bottom: 1px solid #26364f;
+}
+
+.invite-section-heading {
+    margin-bottom: 28px;
+}
+
+.invite-section-heading h2 {
+    font-size: 28px;
+    font-weight: 750;
+    margin: 8px 0;
+}
+
+.invite-section-heading p {
+    color: #9aabc2;
+    margin: 0;
+    font-size: 14px;
+}
+
+/* Referral Card */
+
+.referral-card {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    background: #111c2e;
+    border: 1px solid #26364f;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.referral-card-content {
+    padding: 38px;
+}
+
+.referral-icon {
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(56, 189, 248, 0.12);
+    color: #38bdf8;
+    border-radius: 12px;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.referral-card-content h3 {
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.referral-card-content > p {
+    color: #9aabc2;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+/* Referral Code */
+
+.referral-code-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 18px;
+    background: #1b2a40;
+    border: 1px dashed #38bdf8;
+    border-radius: 9px;
+}
+
+.referral-code-box strong {
+    color: #38bdf8;
+    font-size: 21px;
+    letter-spacing: 1.5px;
+    overflow-wrap: anywhere;
+}
+
+.copy-referral-btn {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 9px 13px;
+    border: none;
+    border-radius: 7px;
+    background: #38bdf8;
+    color: #07111f;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: 0.2s ease;
+}
+
+.copy-referral-btn:hover {
+    background: #7dd3fc;
+}
+
+.copy-feedback {
+    min-height: 20px;
+    margin-top: 7px;
+    color: #34d399;
+    font-size: 12px;
+}
+
+/* Referral Link */
+
+.referral-link-section {
+    margin-top: 17px;
+}
+
+.referral-link-section label,
+.share-section > span {
+    display: block;
+    color: #e5edf8;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.referral-link-box {
+    display: flex;
+    background: #1b2a40;
+    border: 1px solid #26364f;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.referral-link-box input {
+    width: 100%;
+    min-width: 0;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #9aabc2;
+    font-size: 12px;
+    padding: 12px;
+}
+
+.referral-link-box button {
+    width: 48px;
+    flex-shrink: 0;
+    background: #26364f;
+    border: none;
+    color: #38bdf8;
+    font-size: 18px;
+}
+
+.referral-link-box button:hover {
+    background: #324966;
+}
+
+/* Share Buttons */
+
+.share-section {
+    margin-top: 22px;
+}
+
+.share-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.share-button {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 10px 13px;
+    border: 1px solid #26364f;
+    border-radius: 7px;
+    background: #1b2a40;
+    color: #e5edf8;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.share-button:hover {
+    transform: translateY(-2px);
+}
+
+.whatsapp-share:hover {
+    color: #34d399;
+    border-color: #34d399;
+}
+
+.email-share:hover {
+    color: #38bdf8;
+    border-color: #38bdf8;
+}
+
+.other-share:hover {
+    color: #c084fc;
+    border-color: #c084fc;
+}
+
+/* Referral Illustration */
+
+.referral-card-visual {
+    background:
+        radial-gradient(circle at center, rgba(56, 189, 248, 0.16), transparent 65%),
+        linear-gradient(135deg, #142b44, #123b58);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 35px;
+}
+
+.referral-illustration-circle {
+    width: 145px;
+    height: 145px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(56, 189, 248, 0.13);
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    border-radius: 50%;
+    color: #38bdf8;
+    font-size: 75px;
+    margin-bottom: 25px;
+}
+
+.referral-card-visual h3 {
+    font-size: 23px;
+    font-weight: 700;
+    max-width: 300px;
+}
+
+.referral-card-visual p {
+    color: #9aabc2;
+    font-size: 14px;
+    max-width: 300px;
+    margin: 8px 0 0;
+}
+
+/* Cashback Cards */
+
+.cashback-cards {
+    margin-top: 25px;
+}
+
+.cashback-card {
+    height: 100%;
+    text-align: center;
+    padding: 30px;
+    background: #111c2e;
+    border: 1px solid #26364f;
+    border-radius: 13px;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.cashback-card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+
+.cashback-icon {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 18px;
+    background: rgba(52, 211, 153, 0.12);
+    color: #34d399;
+    border-radius: 50%;
+    font-size: 25px;
+}
+
+.friend-cashback .cashback-icon {
+    background: rgba(56, 189, 248, 0.12);
+    color: #38bdf8;
+}
+
+.cashback-for {
+    color: #9aabc2;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.1px;
+}
+
+.cashback-card h3 {
+    color: #34d399;
+    font-size: 42px;
+    font-weight: 800;
+    margin: 12px 0 0;
+}
+
+.friend-cashback h3 {
+    color: #38bdf8;
+}
+
+.cashback-card h4 {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 4px 0 10px;
+}
+
+.cashback-card p {
+    color: #9aabc2;
+    font-size: 13px;
+    line-height: 1.7;
+    max-width: 350px;
+    margin: auto;
+}
+
+/* How it Works */
+
+.how-it-works {
+    margin-top: 55px;
+    padding: 30px;
+    background: #111c2e;
+    border: 1px solid #26364f;
+    border-radius: 13px;
+}
+
+.how-it-works > h3 {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.how-step {
+    height: 100%;
+    position: relative;
+    text-align: center;
+    padding: 10px 15px;
+}
+
+.step-number {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    background: rgba(56, 189, 248, 0.12);
+    color: #38bdf8;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.how-step > i {
+    display: block;
+    color: #38bdf8;
+    font-size: 32px;
+    margin: 16px 0 12px;
+}
+
+.how-step h5 {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.how-step p {
+    color: #9aabc2;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Terms */
+
+.referral-terms {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 25px;
+    padding: 18px;
+    background: rgba(56, 189, 248, 0.06);
+    border: 1px solid #26364f;
+    border-radius: 9px;
+}
+
+.referral-terms > i {
+    color: #38bdf8;
+    font-size: 20px;
+}
+
+.referral-terms strong {
+    color: #e5edf8;
+    font-size: 13px;
+}
+
+.referral-terms p {
+    color: #9aabc2;
+    font-size: 12px;
+    line-height: 1.7;
+    margin: 5px 0 0;
+}
+
+/* Activity Summary */
+
+.referral-summary {
+    margin-bottom: 25px;
+}
+
+.activity-summary-card {
+    height: 100%;
+    padding: 20px;
+    background: #111c2e;
+    border: 1px solid #26364f;
+    border-radius: 11px;
+}
+
+.activity-icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9px;
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.activity-icon.blue {
+    background: rgba(56, 189, 248, 0.12);
+    color: #38bdf8;
+}
+
+.activity-icon.green {
+    background: rgba(52, 211, 153, 0.12);
+    color: #34d399;
+}
+
+.activity-icon.orange {
+    background: rgba(251, 191, 36, 0.12);
+    color: #fbbf24;
+}
+
+.activity-icon.purple {
+    background: rgba(192, 132, 252, 0.12);
+    color: #c084fc;
+}
+
+.activity-summary-card > span {
+    display: block;
+    color: #9aabc2;
+    font-size: 12px;
+    margin-bottom: 7px;
+}
+
+.activity-summary-card > strong {
+    display: block;
+    font-size: 25px;
+    font-weight: 750;
+    overflow-wrap: anywhere;
+}
+
+/* Referral History */
+
+.referral-history-card {
+    background: #111c2e;
+    border: 1px solid #26364f;
+    border-radius: 13px;
+    padding: 25px;
+}
+
+.history-heading {
+    margin-bottom: 22px;
+}
+
+.history-heading h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.history-heading p {
+    color: #9aabc2;
+    font-size: 13px;
+    margin: 0;
+}
+
+.referral-table {
+    --bs-table-bg: transparent;
+    --bs-table-color: #e5edf8;
+    --bs-table-border-color: #26364f;
+    margin-bottom: 0;
+}
+
+.referral-table th {
+    color: #9aabc2;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 15px 12px;
+    white-space: nowrap;
+}
+
+.referral-table td {
+    color: #e5edf8;
+    font-size: 13px;
+    padding: 17px 12px;
+    vertical-align: middle;
+}
+
+.referral-table tbody tr:hover td {
+    background: rgba(56, 189, 248, 0.04);
+}
+
+.referral-status {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.referral-status.completed {
+    background: rgba(52, 211, 153, 0.12);
+    color: #34d399;
+}
+
+.referral-status.pending {
+    background: rgba(251, 191, 36, 0.12);
+    color: #fbbf24;
+}
+
+.referral-status.registered {
+    background: rgba(56, 189, 248, 0.12);
+    color: #38bdf8;
+}
+
+/* Empty State */
+
+.referral-empty-state {
+    text-align: center;
+    padding: 40px 15px;
+}
+
+.referral-empty-state i {
+    color: #38bdf8;
+    font-size: 42px;
+}
+
+.referral-empty-state h5 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-top: 12px;
+}
+
+.referral-empty-state p {
+    color: #9aabc2;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 767px) {
+
+    .invite-header {
+        padding: 48px 0;
+    }
+
+    .invite-header p {
+        font-size: 14px;
+    }
+
+    .invite-section,
+    .cashback-section,
+    .referral-activity-section {
+        padding: 42px 0;
+    }
+
+    .invite-section-heading h2 {
+        font-size: 24px;
+    }
+
+    .referral-card {
+        grid-template-columns: 1fr;
+    }
+
+    .referral-card-content {
+        padding: 23px;
+    }
+
+    .referral-card-visual {
+        padding: 30px 20px;
+    }
+
+    .referral-illustration-circle {
+        width: 110px;
+        height: 110px;
+        font-size: 55px;
+    }
+
+    .referral-card-visual h3 {
+        font-size: 20px;
+    }
+
+    .referral-code-box {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .referral-code-box strong {
+        font-size: 19px;
+    }
+
+    .share-buttons {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .share-button {
+        justify-content: center;
+    }
+
+    .other-share {
+        grid-column: span 2;
+    }
+
+    .how-it-works {
+        padding: 22px 15px;
+    }
+
+    .how-step {
+        padding: 15px 5px;
+    }
+
+    .referral-history-card {
+        padding: 18px 12px;
+    }
+
+    .referral-table th,
+    .referral-table td {
+        padding: 12px 9px;
+        font-size: 11px;
+    }
+
+    .activity-summary-card {
+        padding: 15px;
+    }
+
+    .activity-summary-card > strong {
+        font-size: 22px;
+    }
+}

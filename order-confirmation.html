@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Order Confirmation | ShopNest</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/navbar.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/product-details.css">
+</head>
+
+<body>
+
+    <!--<nav class="navbar navbar-expand-lg border-bottom sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Shop<span>Nest</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span
+                    class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="products.html">Shop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="my-orders.html">My Orders</a></li>
+                </ul>
+                <div class="d-flex gap-2 align-items-center">
+                    <a class="btn btn-outline-primary btn-sm" href="login.html">Login</a>
+                    <a class="btn btn-primary btn-sm" href="cart.html">Cart <span
+                            class="badge text-bg-light">2</span></a>
+                </div>
+            </div>
+        </div>
+    </nav>-->
+
+    <!-- Reusable Navbar -->
+    <div id="navbar-placeholder"></div>
+
+
+    <main class="container page-section">
+        <div class="text-center mx-auto" style="max-width:650px">
+            <div class="order-success">✓</div>
+            <h1 class="section-title">Thank you for your order!</h1>
+            <p class="muted">Your demo order has been placed successfully. A real application would send an order
+                confirmation by email or SMS.</p>
+            <div class="summary-card text-start my-4">
+                <div class="d-flex justify-content-between"><span class="muted">Order
+                        number</span><strong>#SN-2026-00125</strong></div>
+                <div class="d-flex justify-content-between mt-2"><span class="muted">Order date</span><strong>18
+                        November 2026</strong></div>
+                <div class="d-flex justify-content-between mt-2"><span class="muted">Payment method</span><strong>Cash
+                        on delivery</strong></div>
+                <hr>
+                <div class="d-flex justify-content-between"><strong>Total paid / due</strong><strong>₹3,897</strong>
+                </div>
+            </div>
+            <a href="my-orders.html" class="btn btn-primary me-2">View my orders</a><a href="products.html"
+                class="btn btn-outline-secondary">Continue shopping</a>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-5">
+                    <h4 class="text-white">ShopNest</h4>
+                    <p class="mb-0">A simple place to discover products you'll love.</p>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="text-white">Quick links</h6>
+                    <p class="mb-1"><a href="products.html">Shop products</a></p>
+                    <p class="mb-1"><a href="my-orders.html">My orders</a></p>
+                </div>
+                <div class="col-md-4">
+                    <h6 class="text-white">Customer support</h6>
+                    <p class="mb-1">support@shopnest.example</p>
+                    <p class="mb-0">Monday–Saturday, 9 AM–6 PM</p>
+                </div>
+            </div>
+            <hr class="border-secondary my-4"><small>© 2026 ShopNest. Demo frontend project.</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/include.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+
+</html>
